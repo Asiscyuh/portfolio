@@ -1,3 +1,25 @@
+:root {
+    --primary: #111;
+    --secondary: #555;
+    --background: #ffffff;
+    --accent: #f1f1f1;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background);
+    color: var(--primary);
+    line-height: 1.6;
+}
+    html {
+    scroll-behavior: smooth;
+}
 * {
     margin: 0;
     padding: 0;
@@ -10,10 +32,14 @@ body {
 
 /* NAVBAR */
 nav {
+    position: sticky;
+    top: 0;
+    background: white;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 20px 40px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
     background-color: #1f2933;
     top: 0;
     z-index: 1000;
@@ -26,6 +52,17 @@ nav {
 nav ul {
     display: flex;
     list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: var(--secondary);
 }
 
 nav ul li {
@@ -174,4 +211,48 @@ nav ul li a:hover {
 
 .project-card:hover {
     transform: translateY(-8px);
+}
+
+.contact  {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.contact p {
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.contact links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.contact-links a {
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    background-color: #222;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    background-color: #555;
+}
+
+section {
+    padding: 80px 60px;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
 }
