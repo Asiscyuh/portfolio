@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #1f2933;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background-color: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-text {
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 span {
+    color: #2563eb;
+}
+
+.hero-text button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* ABOUT */
+.about {
+    padding: 80px 40px;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about h2 {
+    margin-bottom: 20px;
+}
+
+/* SKILLS */
+.skills {
+    padding: 60px 40px;
+    background-color: #f4f4f4;
+}
+
+.skill {
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.bar {
+    background-color: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 15px;
+    background-color: #2563eb;
+}
+
+/* skill level */
+.html { width: 80%; }
+.css { width: 70%; }
+.js { width: 50% ;}
+
+/* PROJECT */
+.project {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.project-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: white;
+    padding: 20px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* RESPONSIVE*/
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+    
+    .hero {
+        height: auto;
+        padding: 60px 20px;
+    }
+
+    .project-list {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+a, button, .project-card {
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #60a5fa;
+}
+
+.hero-text button:hover {
+    background-color: #1e40af;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
